@@ -166,8 +166,6 @@ class MultiCameraManager:
             }
         return status
 
-
-# Utility functions for HIKVision API access
 class HikVisionAPI:
     def __init__(self, ip: str, username: str, password: str):
         self.base_url = f"http://{ip}/ISAPI"

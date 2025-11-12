@@ -93,7 +93,7 @@ def test_with_camera_handler():
     stream.start()
     
     print("Waiting for frames...")
-    time.sleep(3)  # Give it time to fill the queue
+    time.sleep(3)
     
     print(f"\nFrame queue size: {stream.frame_queue.qsize()}")
     print(f"Frames captured: {stream.frame_count}")
@@ -174,7 +174,6 @@ def test_display():
             print(f"\n✅ Displayed {frame_count} frames")
             break
         
-        # Auto-stop after 100 frames
         if frame_count >= 100:
             print(f"\n✅ Successfully displayed {frame_count} frames")
             break

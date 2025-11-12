@@ -110,7 +110,6 @@ class PersonTracker:
         
         for track_id in lost_track_ids:
             track = self.tracks.pop(track_id)
-            # Only keep tracks that were confirmed (minimum hits)
             if track.total_frames >= self.min_hits:
                 self.completed_tracks.append(track)
         

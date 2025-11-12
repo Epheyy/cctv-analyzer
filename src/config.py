@@ -46,13 +46,12 @@ class Config:
     
     DMSS_USERNAME = os.getenv("DMSS_USERNAME", "admin")
     DMSS_PASSWORD = os.getenv("DMSS_PASSWORD", "")
-    CAMERA_1_IP = "192.168.1.4"  # From Step 1
+    CAMERA_1_IP = "192.168.1.4"
 
     CAMERAS = [
         CameraConfig(
             camera_id="dmss_cam_001",
             name="Store Entrance",
-            # Use the URL format that worked in test_dmss.py
             rtsp_url=f"rtsp://{DMSS_USERNAME}:{DMSS_PASSWORD}@{CAMERA_1_IP}:554/cam/realmonitor?channel=1&subtype=1",
             location="entrance",
             is_entrance=True

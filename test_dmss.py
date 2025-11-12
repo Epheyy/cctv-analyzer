@@ -32,7 +32,6 @@ def test_dmss_rtsp_formats(ip: str, username: str, password: str, port: int = 55
     print(f"\n🔄 Testing {len(url_formats)} URL formats...\n")
     
     for i, url in enumerate(url_formats, 1):
-        # Show URL (hide password)
         display_url = url.replace(password, "********")
         print(f"[{i}/{len(url_formats)}] Testing: {display_url}")
         
@@ -65,7 +64,7 @@ def test_dmss_rtsp_formats(ip: str, username: str, password: str, port: int = 55
         print("     📺 Showing preview (press 'q' to continue to next format)...")
         
         start_time = time.time()
-        while (time.time() - start_time) < 3:  # Show for 3 seconds
+        while (time.time() - start_time) < 3:
             ret, frame = cap.read()
             if ret:
                 cv2.imshow(f"Preview - Format {i}", frame)
