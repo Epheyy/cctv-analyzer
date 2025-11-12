@@ -1,0 +1,2 @@
+track_id,bbox,center,confidence,person_type,first_seen,last_seen,dwell_time,entered,exited,entry_time,exit_time,trajectory_length,camera_id,first_seen_datetime,last_seen_datetime
+6,"(207, 193, 271, 313)","(239, 253)",0.5095598697662354,customer,1762846723.1834297,1762846729.7230303,6.539600610733032,False,False,,,8,dmss_cam_001,2025-11-11T14:38:43.183430,2025-11-11T14:38:49.723030

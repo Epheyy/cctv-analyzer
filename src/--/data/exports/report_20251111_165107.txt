@@ -1,0 +1,27 @@
+============================================================
+RETAIL ANALYTICS DAILY REPORT
+============================================================
+
+Date: 2025-11-11
+Camera ID: dmss_cam_001
+Session Start: 2025-11-11T14:46:30.976325
+
+------------------------------------------------------------
+TRAFFIC SUMMARY
+------------------------------------------------------------
+Total Customer Entries: 37
+Total Customer Exits: 29
+Total Staff Entries: 0
+Total Tracks Recorded: 316
+
+------------------------------------------------------------
+DWELL TIME ANALYSIS (in seconds)
+------------------------------------------------------------
+Average Dwell Time: 53.84 seconds (0.90 minutes)
+Minimum Dwell Time: 0.50 seconds)
+Maximum Dwell Time: 2287.70 seconds)
+Median Dwell Time: 11.34 seconds)
+
+============================================================
+Report Generated: 2025-11-11 16:51:07
+============================================================
