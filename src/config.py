@@ -46,7 +46,7 @@ class Config:
     
     DMSS_USERNAME = os.getenv("DMSS_USERNAME", "admin")
     DMSS_PASSWORD = os.getenv("DMSS_PASSWORD", "")
-    CAMERA_1_IP = "192.168.1.4"
+    CAMERA_1_IP = "192.168.1.6"
 
     CAMERAS = [
         CameraConfig(

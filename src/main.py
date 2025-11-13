@@ -103,16 +103,8 @@ class CCTVAnalyzer:
             cv2.imshow(f"CCTV Analyzer - {camera_id}", display_frame)
         
         return active_tracks, completed_tracks
-        
-        return active_tracks, completed_tracks
     
     def run(self, duration: int = None):
-        """
-        Run the analyzer
-        
-        Args:
-            duration: Run duration in seconds (None = indefinite)
-        """
         self.running = True
         start_time = time.time()
         frame_times = []
@@ -184,7 +176,6 @@ class CCTVAnalyzer:
             self.stop()
     
     def export_all_data(self):
-        """Export data from all cameras"""
         print("\n" + "=" * 60)
         print("📤 EXPORTING DATA")
         print("=" * 60)
@@ -204,7 +195,6 @@ class CCTVAnalyzer:
         print("=" * 60 + "\n")
     
     def print_statistics(self):
-        """Print current statistics"""
         print("\n" + "=" * 60)
         print("📊 CURRENT STATISTICS")
         print("=" * 60)
@@ -227,7 +217,6 @@ class CCTVAnalyzer:
         print("=" * 60 + "\n")
     
     def stop(self):
-        """Stop the analyzer"""
         print("\n🛑 Stopping analyzer...")
         
         self.running = False
@@ -247,7 +236,6 @@ class CCTVAnalyzer:
 
 
 def main():
-    """Main entry point"""
     parser = argparse.ArgumentParser(description='CCTV Analyzer - Retail Analytics')
     parser.add_argument('--duration', type=int, help='Run duration in seconds')
     parser.add_argument('--no-display', action='store_true', help='Disable video display')

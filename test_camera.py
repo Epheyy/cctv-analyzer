@@ -127,7 +127,7 @@ def test_hikvision_api():
     password = os.getenv("HIKVISION_PASSWORD", input("Password: "))
     camera_ip = input("Camera IP: ")
     
-    from camera_handler import HikVisionAPI
+    from src.camera_handler import HikVisionAPI
     
     api = HikVisionAPI(camera_ip, username, password)
     
